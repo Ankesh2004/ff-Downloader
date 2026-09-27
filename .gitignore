@@ -1,0 +1,32 @@
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# venv
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# app generated files
+downloader_config.json
+*.part
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# the saved html page from testing (not part of the project)
+*.html
+*_files/
