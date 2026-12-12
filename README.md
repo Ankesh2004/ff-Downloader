@@ -1,4 +1,4 @@
-# ⚡ FuckingFast Downloader
+# ⚡ ffFast Downloader
 
 A sleek, dark-themed GUI downloader for **fuckingfast.co** links. Paste a bunch of links, hit download, and let it rip. No browser clicking, no ads, no bullshit.
 
@@ -10,7 +10,7 @@ A sleek, dark-themed GUI downloader for **fuckingfast.co** links. Paste a bunch 
 
 ## What it does
 
-You know the drill — you've got 12 parts of a game on fuckingfast.co, each one requires you to click through the site, wait, click again, deal with ads, rinse and repeat. This tool skips all of that.
+You know the drill — you've got 12 parts of a game on fffast.co, each one requires you to click through the site, wait, click again, deal with ads, rinse and repeat. This tool skips all of that.
 
 1. Paste your links (any format — markdown, bare URLs, whatever)
 2. Pick a folder
@@ -48,8 +48,8 @@ It resolves the actual CDN download URLs behind the scenes and downloads everyth
 
 ```bash
 # clone the repo
-git clone https://github.com/yourusername/fuckingfast-downloader.git
-cd fuckingfast-downloader
+git clone https://github.com/yourusername/fffast-downloader.git
+cd fffast-downloader
 
 # install dependencies
 pip install -r requirements.txt
@@ -68,12 +68,12 @@ python downloader.py
 
 1. **Paste links** into the text box at the top. Supports any format:
    ```
-   https://fuckingfast.co/abc123#MyFile.part01.rar
-   https://fuckingfast.co/def456#MyFile.part02.rar
+   https://fffast.co/abc123#MyFile.part01.rar
+   https://fffast.co/def456#MyFile.part02.rar
    ```
    Or markdown format (just copy-paste from the source page):
    ```
-   [https://fuckingfast.co/abc123#MyFile.part01.rar](https://fuckingfast.co/abc123#MyFile.part01.rar)
+   [https://fffast.co/abc123#MyFile.part01.rar](https://fffast.co/abc123#MyFile.part01.rar)
    ```
 
 2. **Set download folder** — browse or type a path. It remembers your last choice.
@@ -93,10 +93,10 @@ Use the dropdown in the bottom-right to set how many files download simultaneous
 
 ## How it works under the hood
 
-1. Takes a fuckingfast.co link like `https://fuckingfast.co/vw1odhm5aiyn`
+1. Takes a fffast.co link like `https://fffast.co/vw1odhm5aiyn`
 2. Extracts the file ID (`vw1odhm5aiyn`)
-3. POSTs to `https://fuckingfast.co/f/vw1odhm5aiyn/go` (the same endpoint the website's download button hits)
-4. Reads the `HX-Redirect` response header to get the real CDN URL (`https://dl.fuckingfast.co/dl/...`)
+3. POSTs to `https://fffast.co/f/vw1odhm5aiyn/go` (the same endpoint the website's download button hits)
+4. Reads the `HX-Redirect` response header to get the real CDN URL (`https://dl.fffast.co/dl/...`)
 5. Downloads from the CDN URL with streaming, progress tracking, and resume support
 
 Uses `cloudscraper` to handle Cloudflare's bot protection on the API endpoint.
@@ -104,7 +104,7 @@ Uses `cloudscraper` to handle Cloudflare's bot protection on the API endpoint.
 ## Project Structure
 
 ```
-fuckingfast-downloader/
+fffast-downloader/
 ├── downloader.py          # the whole app - GUI, download logic, everything
 ├── downloader_config.json # auto-generated config (last used folder, etc.)
 ├── requirements.txt       # python dependencies
@@ -121,7 +121,7 @@ fuckingfast-downloader/
 
 ## Known Limitations
 
-- Download links from fuckingfast.co are **temporary** — they expire after some time. If a link fails, the tool will retry resolving it, but very old links might just be dead.
+- Download links from fffast.co are **temporary** — they expire after some time. If a link fails, the tool will retry resolving it, but very old links might just be dead.
 - Cloudflare might occasionally require a full browser challenge that cloudscraper can't solve. If that happens, try again in a minute.
 - The site might rate-limit if you're hammering it with too many concurrent requests. Keep concurrency at 2-3 to be safe.
 
@@ -141,7 +141,7 @@ MIT — do whatever you want with it. See [LICENSE](LICENSE) for details.
 
 ## Disclaimer
 
-This tool is for personal use. I'm not affiliated with fuckingfast.co. Don't use this to download stuff you don't have the right to download. Be responsible.
+This tool is for personal use. I'm not affiliated with fffast.co. Don't use this to download stuff you don't have the right to download. Be responsible.
 
 ---
 
