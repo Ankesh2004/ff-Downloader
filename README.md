@@ -1,4 +1,4 @@
-# ⚡ ffFast Downloader
+# ⚡ fFast Downloader
 
 A sleek, dark-themed GUI downloader for **fuckingfast.co** links. Paste a bunch of links, hit download, and let it rip. No browser clicking, no ads, no bullshit.
 
